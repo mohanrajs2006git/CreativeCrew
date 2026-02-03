@@ -1,0 +1,51 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+project_name: Audio_out_2
+label: Audio_out_2
+description: |
+  Demonstrates how to create an empty configuration that can be used as a starting point to add components and functionality.
+category: Example|Platform
+filter:
+- name: Device Type
+  value: [SoC]
+- name: MCU
+  value: [32-bit MCU]
+- name: Project Difficulty
+  value: [Beginner]
+package: platform
+quality: production
+readme:
+- {path: readme.md}
+- {path: readme.md}
+source:
+- {path: app.c}
+include:
+- path: .
+  file_list:
+  - {path: app.h}
+sdk: {id: simplicity_sdk, version: 2025.6.2}
+toolchain_settings:
+- {value: -Wall -Werror, option: gcc_compiler_option}
+component:
+- {from: wiseconnect3_sdk, id: SIWG917M111MGTBA}
+- {from: wiseconnect3_sdk, id: brd2605a}
+- {from: wiseconnect3_sdk, id: iostream_vuart_si91x}
+- {from: wiseconnect3_sdk, id: si91x_memory_default_config}
+- {from: wiseconnect3_sdk, id: sl_uart}
+- {from: wiseconnect3_sdk, id: sleeptimer_si91x}
+- {from: wiseconnect3_sdk, id: syscalls}
+- {id: cmsis_rtos2_init}
+- {id: cmsis_rtos2_tick}
+- {id: iostream}
+- instance: [inst]
+  id: iostream_uart_si91x
+- {id: sl_main}
+define:
+- {name: SLI_SI91X_EMPTY_PROJECT}
+ui_hints:
+  highlight:
+  - {path: readme.md, focus: true}
+sdk_extension:
+- {id: wiseconnect3_sdk, version: 3.5.2}
+post_build:
+- {path: Audio_out_2.slpb}
+

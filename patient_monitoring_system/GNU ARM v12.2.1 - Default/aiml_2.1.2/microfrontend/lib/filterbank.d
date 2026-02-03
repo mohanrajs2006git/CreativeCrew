@@ -1,0 +1,12 @@
+aiml_2.1.2/microfrontend/lib/filterbank.o: \
+ C:/Users/Mohan\ Raj\ S/SimplicityStudio/SDKs/simplicity_sdk/extension/aiml-extension/microfrontend/lib/filterbank.c \
+ c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\microfrontend\lib\filterbank.h \
+ c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\microfrontend\lib\utils.h \
+ c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\inc\dsp\sl_ml_fft.h \
+ c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\platform\common\inc\sl_status.h \
+ c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\microfrontend\lib\bits.h
+c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\microfrontend\lib\filterbank.h:
+c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\microfrontend\lib\utils.h:
+c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\inc\dsp\sl_ml_fft.h:
+c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\platform\common\inc\sl_status.h:
+c:\users\mohan\ raj\ s\simplicitystudio\sdks\simplicity_sdk\extension\aiml-extension\microfrontend\lib\bits.h:

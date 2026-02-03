@@ -1,0 +1,94 @@
+autogen/ml/third_party/tflm/micro_allocator.o: \
+ ../autogen/ml/third_party/tflm/micro_allocator.cc \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/tflite_micro_model_config.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_allocator.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/single_arena_buffer_allocator.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/common.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlcc-common.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlcc-c_api_types.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tflite_types.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/ibuffer_allocator.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/c_api_types.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlm-compatibility.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/flatbuffer_utils.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/flatbuffers.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/array.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/base.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/stl_emulation.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/vector.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/buffer.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/buffer_ref.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/verifier.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/detached_buffer.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/allocator.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/default_allocator.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/flatbuffer_builder.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/string.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/struct.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/table.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/vector_downward.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/flexbuffers.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/util.hpp \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tls-schema_generated.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_memory_planner.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_common.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/flatbuffer_conversions_bridge.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/flatbuffer_conversions.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/error_reporter.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlca-error_reporter.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/compatibility.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/op_macros.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_log.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/non_persistent_arena_buffer_allocator.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/persistent_arena_buffer_allocator.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/memory_helpers.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/greedy_memory_planner.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/linear_memory_planner.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_allocation_info.h \
+ C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_arena_constants.h
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/tflite_micro_model_config.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_allocator.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/single_arena_buffer_allocator.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/common.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlcc-common.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlcc-c_api_types.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tflite_types.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/ibuffer_allocator.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/c_api_types.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlm-compatibility.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/flatbuffer_utils.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/flatbuffers.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/array.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/base.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/stl_emulation.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/vector.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/buffer.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/buffer_ref.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/verifier.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/detached_buffer.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/allocator.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/default_allocator.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/flatbuffer_builder.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/string.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/struct.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/table.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/vector_downward.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/flexbuffers.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/flatbuffers/util.hpp:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tls-schema_generated.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_memory_planner.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_common.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/flatbuffer_conversions_bridge.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/flatbuffer_conversions.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/error_reporter.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/tlca-error_reporter.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/compatibility.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/op_macros.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_log.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/non_persistent_arena_buffer_allocator.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/persistent_arena_buffer_allocator.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/memory_helpers.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/greedy_memory_planner.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/linear_memory_planner.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_allocation_info.h:
+C:\Users\Mohan\ Raj\ S\SimplicityStudio\v5_workspace\patient_monitoring_system\autogen/ml/third_party/tflm/micro_arena_constants.h:

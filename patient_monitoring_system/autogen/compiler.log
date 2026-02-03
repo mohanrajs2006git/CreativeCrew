@@ -1,0 +1,20 @@
+2026-02-03 14:49:43,050 - root - DEBUG - Input directory: C:\Users\Mohan Raj S\SimplicityStudio\v5_workspace\patient_monitoring_system\config\tflite
+2026-02-03 14:49:43,050 - root - DEBUG - Output directory: C:\Users\MOHANR~1\AppData\Local\Temp\apack_mvp_compiler14750364338922467657\output
+2026-02-03 14:49:43,050 - root - DEBUG - Part Number: siwg917m111mgtba
+2026-02-03 14:49:43,052 - root - DEBUG - Found tflite file: C:\Users\Mohan Raj S\SimplicityStudio\v5_workspace\patient_monitoring_system\config\tflite\keyword_spotting.tflite
+2026-02-03 14:49:43,052 - root - DEBUG - Board platform selected: si91x
+2026-02-03 14:49:43,052 - root - DEBUG - OS: win32
+2026-02-03 14:49:43,052 - root - DEBUG - Executable selected: ./mvp_compiler.exe
+2026-02-03 14:49:47,868 - root - DEBUG - Running version: 0.3.0+gb4d9e231c.d20250908
+NPU Toolkit version: b4d9e231 (2025-03-28)
+TF-Lite Micro version: 6fc405dd (2025-03-07)
+
+
+2026-02-03 14:49:57,130 - root - DEBUG - compiler ran with these arguments: ['./mvp_compiler.exe', '--accelerator', 'mvpv1', '--platform', 'si91x', '--weights-paging', '--output', WindowsPath('C:/Users/Mohan Raj S/SimplicityStudio/v5_workspace/patient_monitoring_system/config/temp'), '-x', 'codegen.profiler_enabled=1', '-x', 'codegen.shorten_paths=1', WindowsPath('C:/Users/Mohan Raj S/SimplicityStudio/v5_workspace/patient_monitoring_system/config/tflite/keyword_spotting.tflite')]
+2026-02-03 14:49:57,130 - root - DEBUG - compiler executable returned 0
+2026-02-03 14:49:57,131 - root - DEBUG - model compiled in archive: C:\Users\Mohan Raj S\SimplicityStudio\v5_workspace\patient_monitoring_system\config\temp\keyword_spotting-mvpv1-e8ab8296.zip
+2026-02-03 14:49:57,387 - root - DEBUG - archive extracted to C:\Users\Mohan Raj S\SimplicityStudio\v5_workspace\patient_monitoring_system\config\temp\keyword_spotting-mvpv1-e8ab8296
+2026-02-03 14:50:01,477 - root - DEBUG - model files moved to C:\Users\MOHANR~1\AppData\Local\Temp\apack_mvp_compiler14750364338922467657\output
+2026-02-03 14:50:01,478 - root - DEBUG - deleted: C:\Users\Mohan Raj S\SimplicityStudio\v5_workspace\patient_monitoring_system\config\temp\keyword_spotting-mvpv1-e8ab8296.zip
+2026-02-03 14:50:01,650 - root - DEBUG - deleted: C:\Users\Mohan Raj S\SimplicityStudio\v5_workspace\patient_monitoring_system\config\temp\keyword_spotting-mvpv1-e8ab8296
+2026-02-03 14:50:01,660 - root - DEBUG - generated C:\Users\MOHANR~1\AppData\Local\Temp\apack_mvp_compiler14750364338922467657\output/sl_ml_model_keyword_spotting.h for model: keyword_spotting
