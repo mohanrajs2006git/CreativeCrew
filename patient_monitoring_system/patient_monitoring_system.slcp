@@ -62,7 +62,7 @@ component:
 define:
 - {name: SUPPORT_CPLUSPLUS, value: '1'}
 config_file:
-- {path: config/tflite/keyword_spotting_on_off_v3.tflite, directory: tflite}
+- {path: config/tflite/keyword_spotting.tflite, directory: tflite}
 configuration:
 - {name: SL_BOARD_ENABLE_VCOM, value: '1'}
 - {name: SL_IOSTREAM_USART_VCOM_CONVERT_BY_DEFAULT_LF_TO_CRLF, value: '1'}
