@@ -43,7 +43,7 @@ version = "0"
   slc-cli = [{ installer = "archive", type = "tools", version = "6.0.16" }]
   unity_test_framework = [{ installer = "conan", ref = "unity_test_framework/1.0.0@silabs#861d729761c49a68604719d027338e4e", type = "sdk", version = "1.0.0" }]
   usb = [{ installer = "conan", ref = "usb/1.0.0@silabs#2f2b99e92eb9521760434d959b624896", type = "sdk", version = "1.0.0" }]
-  # wiseconnect = [{ installer = "conan", ref = "wiseconnect/4.0.0@silabs#3c6dcb3c3d67eeb87e630021a8da1b55", type = "sdk", version = "4.0.0" }]
+  wiseconnect = [{ installer = "conan", ref = "wiseconnect/4.0.0@silabs#3c6dcb3c3d67eeb87e630021a8da1b55", type = "sdk", version = "4.0.0" }]
   zap = [{ installer = "archive", type = "apack", version = "2025.12.02" }]
 
 [engine]

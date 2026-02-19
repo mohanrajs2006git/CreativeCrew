@@ -3,7 +3,7 @@ parameters:
 - name: "build_dir"
 constants:
 - name: "project_name"
-  value: "Audio_out"
+  value: "Audio_out_2"
 steps:
 - task: "create_rps"
   output: "{{build_dir}}/{{project_name}}.rps"
