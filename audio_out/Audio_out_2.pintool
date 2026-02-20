@@ -2,6 +2,16 @@
 <device:XMLDevice xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:device="http://www.silabs.com/ss/hwconfig/document/device.ecore" name="pin_tool.siwg917m111mgtba" partId="mcu.arm.wfm.siwg917m111mgtba" contextId="com.silabs.sdk.stack.sisdk:2025.12.1._-683426525563987569">
   <mode name="DefaultMode">
     <property object="DefaultMode" propertyId="mode.diagramLocation" value="100, 100"/>
+    <property object="PORTIO" propertyId="portio.uart1.enable.rx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.uart1.enable.tx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.ulp_uart.enable.rx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.ulp_uart.enable.tx" value="Enabled"/>
+    <property object="PORTIO" propertyId="portio.ulp_uart.location.rx" value="3"/>
+    <property object="PORTIO" propertyId="portio.ulp_uart.location.tx" value="1"/>
+    <property object="UART1" propertyId="ABModule.selectedRequirement" value="uart1%T%SL_UART1%T%sl_si91x_uart_common_config.h"/>
+    <property object="UART1" propertyId="ABPeripheral.included" value="true"/>
+    <property object="ULP_GPIO_11" propertyId="pin.name" value=""/>
+    <property object="ULP_GPIO_9" propertyId="pin.name" value=""/>
   </mode>
   <modeTransition>
     <property object="RESET &#x2192; DefaultMode" propertyId="modeTransition.source" value="RESET"/>
